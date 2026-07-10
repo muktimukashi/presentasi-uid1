@@ -1,50 +1,50 @@
 const slides = [
     {
-        title: "1. Apa Itu Antropologi",
+        title: "Apa Itu Antropologi",
         img: "asset/Slide1.JPG"
     },
     {
-        title: "2. Mengapa Penting Bagi Pengurus BEM",
+        title: "Mengapa Penting Bagi Pengurus BEM",
         img: "asset/Slide2.JPG"
     },
     {
-        title: "3. Ruang Lingkup Antropologi",
+        title: "Ruang Lingkup Antropologi",
         img: "asset/Slide3.JPG"
     },
     {
-        title: "4. Unsur Budaya (7 Unsur Universal)",
+        title: "1. Unsur Budaya (7 Unsur Universal)",
         img: "asset/Slide4.JPG"
     },
     {
-        title: "5. Metode Antropologi",
+        title: "2. Metode Antropologi",
         img: "asset/Slide5.JPG"
     },
     {
-        title: "6. Contoh Penerapan",
+        title: "3. Contoh Penerapan",
         img: "asset/Slide6.JPG"
     },
     {
-        title: "7. Peran BEM di Era Global",
+        title: "4. Peran BEM di Era Global",
         img: "asset/Slide7.JPG"
     },
     {
-        title: "8. Pesan Keberagaman",
+        title: "5. Pesan Keberagaman",
         img: "asset/Slide8.JPG"
     },
     {
-        title: "9. Kesimpulan",
+        title: "6. Kesimpulan",
         img: "asset/Slide9.JPG"
     },
     {
-        title: "10. Poster Presentasi",
+        title: "7. Poster Presentasi",
         img: "asset/Slide10.JPG"
     },
     {
-        title: "11. Poster Lengkap",
+        title: "8. Poster Lengkap",
         img: "asset/Slide11.JPG"
     },
     {
-        title: "12. Ilustrasi Presentasi",
+        title: "9. Ilustrasi Presentasi",
         img: "asset/Slide12.JPG"
     }
 ];
@@ -99,3 +99,4 @@ document.addEventListener("keydown", (event) => {
 });
 
 showSlide(0);
+
