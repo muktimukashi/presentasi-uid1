@@ -4,7 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Presentasi Antropologi</title>
-<link rel="stylesheet" href="style.css">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<link rel="stylesheet" id="appStyle">
+<script>
+    document.getElementById("appStyle").href = "style.css?v=" + Date.now();
+</script>
 </head>
 <body>
 
@@ -26,6 +32,11 @@
     </div>
 </div>
 
-<script src="script.js"></script>
+<script>
+    const appScript = document.createElement("script");
+    appScript.src = "script.js?v=" + Date.now();
+    document.body.appendChild(appScript);
+</script>
 </body>
 </html>
+
