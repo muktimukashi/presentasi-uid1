@@ -12,39 +12,39 @@ const slides = [
         img: "asset/Slide3.JPG"
     },
     {
-        title: "1. Unsur Budaya (7 Unsur Universal)",
+        title: "1. Apa itu Antropologi",
         img: "asset/Slide4.JPG"
     },
     {
-        title: "2. Metode Antropologi",
+        title: "2. Mengapa Penting bagi pengurus BEM",
         img: "asset/Slide5.JPG"
     },
     {
-        title: "3. Contoh Penerapan",
+        title: "3. Ruang Lingkup Antropologi",
         img: "asset/Slide6.JPG"
     },
     {
-        title: "4. Peran BEM di Era Global",
+        title: "4. Unsur Budaya (7 Unsur universal)",
         img: "asset/Slide7.JPG"
     },
     {
-        title: "5. Pesan Keberagaman",
+        title: "5. Metode Antropologi yang dapat digunakan BEM",
         img: "asset/Slide8.JPG"
     },
     {
-        title: "6. Kesimpulan",
+        title: "6. Contoh Penerapan",
         img: "asset/Slide9.JPG"
     },
     {
-        title: "7. Poster Presentasi",
+        title: "7. Peran BEM di Era Global",
         img: "asset/Slide10.JPG"
     },
     {
-        title: "8. Poster Lengkap",
+        title: "8. Memahami dan Menghargai",
         img: "asset/Slide11.JPG"
     },
     {
-        title: "9. Ilustrasi Presentasi",
+        title: "9. Kesimpulan",
         img: "asset/Slide12.JPG"
     }
 ];
